@@ -103,7 +103,10 @@
   box-shadow: 0 8px 40px rgba(0, 0, 0, 0.35);
 }
 
-/* The DOI stays in the BibTeX popup (Bib button) but gets no button of its own. */
+/* The DOI stays in the BibTeX popup (Bib button) but gets no button of its own.
+   The ignore markers stop PurgeCSS (deploy step) from stripping this rule: it can't match the href attribute selector. */
+/* purgecss start ignore */
 .publications .links a[href^="https://doi.org/"] {
   display: none;
 }
+/* purgecss end ignore */
