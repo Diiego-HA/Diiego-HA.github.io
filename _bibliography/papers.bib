@@ -8,8 +8,22 @@
 % In abstracts, escape special LaTeX characters: \% \& \_ \#
 % TODO: replace author lists with the exact order from the camera-ready papers.
 
+@article{hernandezanton2026cycledrift,
+  abbr        = {Image Generation},
+  title       = {{CycleDrift}: One-Step Unpaired Image Translation with Drifting Models},
+  author      = {Hern{\'a}ndez Ant{\'o}n, Diego and Sulun, Serkan and Zhu, Yuanzhi and Butt, Muhammad Atif and {van de Weijer}, Joost},
+  journal     = {arXiv preprint arXiv:2612.07383},
+  year        = {2026},
+  abstract    = {Cycle consistency unlocked unpaired image translation; however, diffusion models cannot leverage it directly due to the prohibitive cost of backpropagating through iterative denoising steps. In contrast, recent drifting models generate images in a single function evaluation without adversarial losses, making end-to-end cycle constraints computationally practical. We therefore introduce CycleDrift, combining diffusion-grade visual quality with efficient one-step generation for unpaired translation. We realize CycleDrift by coupling two single-step generators under cycle consistency and a non-adversarial distribution-matching objective. As this results in deterministic mappings, we further propose CycleDrift-Z to enable multimodality by conditioning on discrete latent codes, interpolable for intermediate styles. Lightweight encoders recover these latents during training, eliminating the discriminators and regularization terms continuous approaches use for latent codes. Across six translation tasks on AFHQ and CelebA-HQ, CycleDrift matches the realism of the state-of-the-art diffusion translator in both metrics and user preference while running 296× faster. Furthermore, CycleDrift-Z achieves diverse, code-consistent translations without sacrificing quality or speed.},
+  arxiv       = {2612.07383},
+  website     = {https://diiego-ha.github.io/CycleDrift/},
+  preview     = {cycledrift.png},
+  bibtex_show = {true},
+  selected    = {true}
+}
+
 @inproceedings{butt2026numcolor,
-  abbr        = {Generative Models},
+  abbr        = {Image Generation},
   title       = {NumColor: Precise Numeric Color Control in Text-to-Image Generation},
   author      = {Butt, Muhammad Atif and Hern{\'a}ndez, Diego and Gomez-Villa, Alexandra and Wang, Kai and Vazquez-Corral, Javier and {van de Weijer}, Joost},
   booktitle   = {European Conference on Computer Vision (ECCV)},
