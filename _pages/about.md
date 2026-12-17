@@ -25,7 +25,7 @@ latest_posts:
 
 <link rel="stylesheet" href="{{ '/assets/css/site-custom.css' | relative_url }}">
 
-I am a PhD student in the [Learning and Machine Perception (LAMP)](http://lamp.cvc.uab.es/) group at the [Computer Vision Center (CVC)](https://www.cvc.uab.es/) (Barcelona), supervised by [Joost van de Weijer](https://scholar.google.com/citations?user=Gsw2iUEAAAAJ&hl=en). My current research focuses on **generative models**, with an earlier background in **virtual humans**.
+I am a PhD student in the [Learning and Machine Perception (LAMP)](http://lamp.cvc.uab.es/) group at the [Computer Vision Center (CVC)](https://www.cvc.uab.es/) (Barcelona), supervised by [Joost van de Weijer](https://scholar.google.com/citations?user=Gsw2iUEAAAAJ&hl=en). My current research focuses on continual learning for foundation models. Before that, I worked on generative models and virtual humans.
 
 My background sits between mathematics and computing. I hold a double Bachelor's degree in [Mathematics and Computer Science](https://web.ub.edu/en/web/facultat-matematiques-informatica/w/infograu-bachelordegree-g1166) from the [Universitat de Barcelona](https://www.ub.edu/) (2025) and a Master's in [Computer Vision](https://mcv.uab.cat/) from the [Universitat Autònoma de Barcelona](https://www.uab.cat/) (2026).
 
